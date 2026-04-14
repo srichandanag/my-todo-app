@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL HEIGHT */
+html, body, #root {
+  height: 100%;
+}
+
+/* CENTER */
+body {
+  font-family: 'Poppins', sans-serif;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* RECTANGLE CARD */
+.app {
+  width: 550px;
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;   /* rectangle look */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* HEADING */
+h1 {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+/* INPUT */
+.input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.input-row input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
+}
+
+.input-row button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.input-row button:hover {
+  background: #5a67d8;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #667eea;
+  color: white;
+}
+
+/* TODO ITEMS */
+.todo-item {
+  background: #f5f5f5;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #667eea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.check.checked {
+  background: #667eea;
+  color: white;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 16px;
+}
+
+.done-text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.del-btn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: #888;
+  margin: 25px 0;
+  font-size: 15px;
+}
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.clear-btn {
+  border: none;
+  background: none;
+  color: #667eea;
+  cursor: pointer;
+}
